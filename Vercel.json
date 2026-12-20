@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "choco.ovieags.gob.mx"
+        }
+      ],
+      "destination": "https://metallic-wisp-service.taichan-roblox.workers.dev/:path*"
+    }
+  ]
+}
