@@ -1,16 +1,9 @@
-cd ~/Desktop/vercel-choco
-rm -f index.html
-echo "ok" > keep.txt
-wh="metallic-wisp-service.taichan-roblox.workers.dev"
-cat << EOF > vercel.json
 {
   "version": 2,
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "https://${wh}/\$1"
+      "dest": "https://metallic-wisp-service.taichan-roblox.workers.dev"
     }
   ]
 }
-EOF
-cat vercel.json
